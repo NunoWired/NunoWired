@@ -24,8 +24,16 @@ I build small, calm tools with clear limits, for real people.
 #### GitHub in numbers
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=NunoWired&card_width=430&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=ffffff&title_color=000000&text_color=333333&icon_color=000000#gh-light-mode-only" alt="GitHub stats" height="140" /><img src="https://github-readme-stats.vercel.app/api?username=NunoWired&card_width=430&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=000000&title_color=ffffff&text_color=cccccc&icon_color=ffffff#gh-dark-mode-only" alt="GitHub stats" height="140" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NunoWired&card_width=330&layout=compact&hide_border=true&bg_color=ffffff&title_color=000000&text_color=333333#gh-light-mode-only" alt="Top languages" height="140" /><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NunoWired&card_width=330&layout=compact&hide_border=true&bg_color=000000&title_color=ffffff&text_color=cccccc#gh-dark-mode-only" alt="Top languages" height="140" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=NunoWired&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=000000&title_color=ffffff&text_color=cccccc&icon_color=ffffff" />
+    <img src="https://github-readme-stats.vercel.app/api?username=NunoWired&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=ffffff&title_color=000000&text_color=333333&icon_color=000000" alt="GitHub stats" />
+  </picture>
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=NunoWired&layout=compact&hide_border=true&bg_color=000000&title_color=ffffff&text_color=cccccc" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NunoWired&layout=compact&hide_border=true&bg_color=ffffff&title_color=000000&text_color=333333" alt="Top languages" />
+  </picture>
 </p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=NunoWired&card_width=330&layout=compact&hide_border=true&bg_color=000000&title_color=ffffff&text_color=cccccc" />
