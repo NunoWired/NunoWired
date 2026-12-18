@@ -24,8 +24,8 @@ I build small, calm tools with clear limits, for real people.
 #### GitHub in numbers
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=NunoWired&show_icons=true&hide_border=true&bg_color=000000&title_color=ffffff&text_color=cccccc&icon_color=ffffff" />
-  <img src="https://github-readme-stats.vercel.app/api?username=NunoWired&show_icons=true&hide_border=true&bg_color=ffffff&title_color=000000&text_color=333333&icon_color=000000" alt="GitHub stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=NunoWired&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=000000&title_color=ffffff&text_color=cccccc&icon_color=ffffff" />
+  <img src="https://github-readme-stats.vercel.app/api?username=NunoWired&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=ffffff&title_color=000000&text_color=333333&icon_color=000000" alt="GitHub stats" />
 </p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=NunoWired&layout=compact&hide_border=true&bg_color=000000&title_color=ffffff&text_color=cccccc" />
