@@ -35,8 +35,3 @@ I build small, calm tools with clear limits, for real people.
     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NunoWired&layout=compact&hide_border=true&bg_color=ffffff&title_color=000000&text_color=333333" alt="Top languages" />
   </picture>
 </p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=NunoWired&card_width=330&layout=compact&hide_border=true&bg_color=000000&title_color=ffffff&text_color=cccccc" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NunoWired&card_width=330&layout=compact&hide_border=true&bg_color=ffffff&title_color=000000&text_color=333333" alt="Top languages" height="140" />
-</p>
-</p>
